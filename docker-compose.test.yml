@@ -1,6 +1,6 @@
 services:
   postgres-test:
-    image: postgres:18
+    image: postgres:19
     container_name: postgres-test
     restart: unless-stopped
     environment:
